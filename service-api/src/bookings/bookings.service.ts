@@ -16,8 +16,6 @@ export class BookingsService {
       include: { bookings: { select: { id: true } } },
     });
 
-    console.log(event);
-
     if (!event) {
       throw new NotFoundException(`События нет такого: ${event_id}`);
     }
